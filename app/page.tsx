@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { VibeUncleHeader } from '@/components/VibeUncleHeader'
+import { UncleFooter } from '@/components/UncleFooter'
 import { MonthCalendarNav } from '@/components/MonthCalendarNav'
 import { PhotoGallery } from '@/components/PhotoGallery'
 import type { MonthIndex } from '@/types'
@@ -134,6 +135,7 @@ export default function Home() {
             ⌁ caretaker ⌁
           </Link>
         </div>
+        <UncleFooter />
       </footer>
     </main>
   )
