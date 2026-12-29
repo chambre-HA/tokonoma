@@ -3,8 +3,6 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import { VibeUncleHeader } from '@/components/VibeUncleHeader'
-import { UncleFooter } from '@/components/UncleFooter'
 import { MonthCalendarNav } from '@/components/MonthCalendarNav'
 import { PhotoGallery } from '@/components/PhotoGallery'
 import type { MonthIndex } from '@/types'
@@ -27,8 +25,6 @@ export default function Home() {
 
   return (
     <main className="min-h-screen pb-24">
-      <VibeUncleHeader />
-
       {/* Brand mark */}
       <header className="pt-16 md:pt-24 pb-8 px-4 text-center">
         <motion.div
@@ -135,7 +131,11 @@ export default function Home() {
             ⌁ caretaker ⌁
           </Link>
         </div>
-        <UncleFooter />
+        <p className="mt-4 text-xs text-[var(--ink-mute)]">
+          <a href="https://gpgb.app" className="underline underline-offset-2 hover:opacity-80">
+            大道大商应用中心 · GreatPath Apps
+          </a>
+        </p>
       </footer>
     </main>
   )

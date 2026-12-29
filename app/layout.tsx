@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://tokonoma.gpgb.app'),
   title: '花间静茶 · Tokonoma',
   description: '床之间 — a quiet alcove for displaying nature\'s beauty through the seasons.',
   icons: {
