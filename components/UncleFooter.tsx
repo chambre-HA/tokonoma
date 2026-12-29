@@ -1,7 +1,6 @@
 // Links back to this app's page on vibeuncle.com and to a few related apps
 const RELATED = [
   { name: 'Picaku', href: 'https://vibeuncle.com/apps/picaku' },
-  { name: 'Quiet Question', href: 'https://vibeuncle.com/apps/quiet-question' },
 ]
 
 export function UncleFooter() {
