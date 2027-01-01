@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import SiteHeader from '@/components/SiteHeader'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://tokonoma.gpgb.app'),
@@ -32,6 +33,7 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased">
+        <SiteHeader />
         {children}
       </body>
     </html>
